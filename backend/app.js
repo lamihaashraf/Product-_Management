@@ -28,6 +28,7 @@ app.use(express.json())
 //     origin: 'http://localhost:5173',
 //     Credentials:true
 // }))
+
 app.use(cors({
     origin: [
         'http://localhost:5173',
